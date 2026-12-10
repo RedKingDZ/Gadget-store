@@ -1,0 +1,32 @@
+{
+  "name": "gadget-store",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "sync": "vite build && cap sync android",
+    "android": "vite build && cap sync android && cap open android",
+    "icons": "capacitor-assets generate --android --iconBackgroundColor '#7c6fff' --splashBackgroundColor '#0a0a0f' --splashBackgroundColorDark '#0a0a0f'"
+  },
+  "dependencies": {
+    "@capacitor/android": "8.5.2",
+    "@capacitor/app": "8.1.2",
+    "@capacitor/core": "8.5.2",
+    "@capacitor/filesystem": "8.1.4",
+    "@capacitor/share": "8.0.3",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "3.0.5",
+    "@capacitor/cli": "8.5.2",
+    "@vitejs/plugin-react": "6.1.1",
+    "vite": "8.3.2"
+  },
+  "description": "Gadget Store \u2014 stock, sales and profit tracker (DZD) for Android",
+  "engines": {
+    "node": ">=22"
+  }
+}

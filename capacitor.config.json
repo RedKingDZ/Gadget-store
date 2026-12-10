@@ -1,0 +1,14 @@
+{
+  "appId": "com.younes.gadgetstore",
+  "appName": "Gadget Store",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#0a0a0f"
+  },
+  "plugins": {
+    "SystemBars": {
+      "insetsHandling": "css",
+      "style": "DARK"
+    }
+  }
+}
